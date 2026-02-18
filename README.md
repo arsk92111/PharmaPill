@@ -57,6 +57,6 @@ Cart or wishlist Adding page
 
 >>add/update image {for medicine multiple images}
 ![add multiple image medicine](https://github.com/s2021027010/Pharma-Pill/assets/120708899/323cf9e0-a861-453e-9750-5e84a9af3097)
-
+ 
 >>Add medicine Admin page 
 ![Add Medicine - Admin](https://github.com/s2021027010/Pharma-Pill/assets/120708899/2005aabe-fa98-4c0e-b84d-c4b9c6c37eb4)
